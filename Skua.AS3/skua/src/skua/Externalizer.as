@@ -73,6 +73,8 @@ public class Externalizer {
         this.addCallback("getTargetMonster", Monster.getTargetMonster);
         this.addCallback("attackMonsterName", Monster.attackMonsterByName);
         this.addCallback("attackMonsterID", Monster.attackMonsterByID);
+        this.addCallback("selectMonsterName", Monster.selectMonsterByName);
+        this.addCallback("selectMonsterID", Monster.selectMonsterByID);
 
         // Skills
         this.addCallback("canUseSkill", Skills.canUseSkill);
@@ -109,6 +111,9 @@ public class Externalizer {
         this.addCallback("GetAurasValue", Auras.GetAurasValue);
         this.addCallback("rebuilduoTree", Auras.rebuilduoTree);
         this.addCallback("rebuildmonTree", Auras.rebuildmonTree);
+        this.addCallback("GetAuraTracker", Auras.GetAuraTracker);
+        this.addCallback("GetAuraIcon", Auras.GetAuraIcon);
+        this.addCallback("GetAuraCasters", Auras.AuraCasters);
 
         // Packets
         this.addCallback("sendClientPacket", Main.sendClientPacket);
